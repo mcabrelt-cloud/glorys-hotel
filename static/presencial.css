@@ -1,0 +1,827 @@
+/* ==========================================================================
+   TIPOGRAFÍAS Y PALETA OFICIAL GLORY'S
+   ========================================================================== */
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Montserrat:wght@400;500;600;700&display=swap');
+
+:root {
+  --carbon-pizarra: #1a1e27;
+  --ocaso-oscuro: #21191b;
+  --crema-atardecer: #fbf7f2;
+  --arena-calida: #f3ebe0;
+  --blanco: #ffffff;
+  --oro-brillo: #f6e2a4;
+  --oro-medio: #dfb958;
+  --ambar-sol: #d9944a;
+  --terracota-suave: #b5653b;
+  --borde-arena: #e2d3bf;
+  --texto-profundo: #241e20;
+  --texto-suave: #655a5d;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+a, button, .navbar-glorys, .nav-movil-inferior, .material-symbols-outlined {
+  user-select: none;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  outline: none;
+}
+
+::selection {
+  background: rgba(217, 148, 74, 0.25);
+  color: inherit;
+}
+
+html {
+  scroll-behavior: smooth;
+  scrollbar-width: thin;
+  scrollbar-color: var(--ambar-sol) var(--ocaso-oscuro);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--ocaso-oscuro);
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, var(--oro-brillo), var(--ambar-sol));
+  border-radius: 999px;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--arena-calida);
+  color: var(--texto-profundo);
+  font-family: 'MontserratXia', 'Montserrat', sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+.contenedor-ancho {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 44px;
+}
+
+/* ==========================================================================
+   ENCABEZADO SUPERIOR (CARBÓN PIZARRA Y ORO)
+   ========================================================================== */
+.navbar-glorys {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 14px 44px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  background:
+    radial-gradient(circle at 84% 50%, rgba(223, 185, 88, 0.13) 0%, transparent 32%),
+    rgba(22, 26, 34, 0.96);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(223, 185, 88, 0.3);
+  z-index: 1000;
+}
+
+#barra-progreso-scroll {
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  height: 2px;
+  width: 0%;
+  background: linear-gradient(90deg, #9e7b1c, #fff4cf, #dfb958);
+}
+
+.nav-izquierda, .nav-derecha {
+  flex: 1;
+  display: flex;
+  align-items: center;
+}
+
+.nav-derecha {
+  justify-content: flex-end;
+  gap: 18px;
+}
+
+.enlace-volver {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #e5e9f0;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 500;
+  transition: color 0.25s ease, gap 0.25s ease;
+}
+
+.enlace-volver:hover {
+  color: var(--oro-brillo);
+  gap: 12px;
+}
+
+.marca-central {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-decoration: none;
+}
+
+.icono-corona {
+  width: 24px;
+  height: 14px;
+  margin-bottom: 2px;
+}
+
+.nombre-marca {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: 5px;
+  line-height: 1;
+  background: linear-gradient(180deg, #fff5d6 0%, #dfb958 62%, #9e7b1c 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.sub-marca {
+  font-size: 8px;
+  font-weight: 600;
+  letter-spacing: 3.5px;
+  color: #cbd5e1;
+  margin-top: 3px;
+}
+
+.enlace-telefono {
+  color: #e5e9f0;
+  text-decoration: none;
+  font-size: 12.5px;
+  font-weight: 500;
+  transition: color 0.25s ease;
+}
+
+.enlace-telefono:hover {
+  color: var(--oro-brillo);
+}
+
+.btn-nav-estancias {
+  color: var(--oro-brillo);
+  background: rgba(223, 185, 88, 0.1);
+  border: 1px solid rgba(223, 185, 88, 0.55);
+  text-decoration: none;
+  font-size: 12.5px;
+  font-weight: 600;
+  padding: 7px 18px;
+  border-radius: 999px;
+  transition: background 0.25s ease, color 0.25s ease;
+}
+
+.btn-nav-estancias:hover {
+  background: linear-gradient(135deg, #f6e2a4, #dfb958);
+  color: #161a22;
+}
+
+/* ==========================================================================
+   CABECERA EDITORIAL DE LA GUÍA
+   ========================================================================== */
+.hero-guia {
+  background:
+    radial-gradient(circle at 50% 25%, rgba(223, 185, 88, 0.16) 0%, transparent 60%),
+    linear-gradient(180deg, #1a1e27 0%, #21191b 100%);
+  color: var(--blanco);
+  text-align: center;
+  padding: 136px 24px 76px 24px;
+  border-bottom: 2px solid rgba(223, 185, 88, 0.4);
+}
+
+.etiqueta-hero {
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3.5px;
+  color: var(--oro-brillo);
+  margin-bottom: 12px;
+}
+
+.hero-guia h1 {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(36px, 5.2vw, 56px);
+  font-weight: 600;
+  margin: 0 0 14px 0;
+  line-height: 1.1;
+}
+
+.hero-guia p {
+  font-size: 15.5px;
+  color: #e2d6ca;
+  max-width: 540px;
+  margin: 0 auto 26px auto;
+  line-height: 1.65;
+}
+
+.trazo-dorado-hero {
+  width: 60px;
+  height: 1.5px;
+  margin: 0 auto;
+  background: linear-gradient(90deg, #b5653b, #f6e2a4);
+}
+
+/* ==========================================================================
+   RECORRIDO ILUSTRADO Y FLECHAS QUE SE DIBUJAN AL HACER SCROLL
+   ========================================================================== */
+.seccion-recorrido {
+  padding: 88px 0 96px 0;
+}
+
+.paso-bloque {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 56px;
+  align-items: center;
+}
+
+.paso-bloque.invertido .paso-ilustracion {
+  order: 2;
+}
+
+.paso-bloque.invertido .paso-texto {
+  order: 1;
+}
+
+.paso-ilustracion {
+  background: var(--blanco);
+  border: 1px solid var(--borde-arena);
+  border-radius: 18px;
+  padding: 16px;
+  box-shadow: 0 20px 44px rgba(36, 30, 32, 0.08);
+}
+
+
+
+.svg-escena {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.pulso-timbre {
+  animation: latidoTimbre 2.2s infinite ease-in-out;
+  transform-origin: 119px 108px;
+}
+
+.onda-sonido {
+  animation: ondaParpadeo 2.2s infinite ease-in-out;
+}
+
+@keyframes latidoTimbre {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.25); opacity: 0.75; }
+}
+
+@keyframes ondaParpadeo {
+  0%, 100% { opacity: 0.25; }
+  50% { opacity: 1; }
+}
+
+.paso-numero {
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3.2px;
+  color: var(--terracota-suave);
+  margin-bottom: 8px;
+}
+
+.paso-texto h2 {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(28px, 3.8vw, 38px);
+  font-weight: 600;
+  color: var(--texto-profundo);
+  margin: 0 0 12px 0;
+  line-height: 1.15;
+}
+
+.paso-texto p {
+  font-size: 15px;
+  color: var(--texto-suave);
+  line-height: 1.75;
+  margin: 0 0 20px 0;
+}
+
+.paso-texto strong {
+  color: var(--texto-profundo);
+}
+
+.paso-linea-dato,
+.lista-kit-linea {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  padding-top: 14px;
+  border-top: 1px solid var(--borde-arena);
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--texto-profundo);
+}
+
+.lista-kit-linea span:nth-child(even) {
+  color: var(--ambar-sol);
+}
+
+.btn-editorial {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--texto-profundo);
+  border: 1px solid var(--texto-profundo);
+  border-radius: 999px;
+  padding: 11px 22px;
+  transition: background 0.25s ease, color 0.25s ease;
+}
+
+.btn-editorial .material-symbols-outlined {
+  font-size: 18px;
+}
+
+.btn-editorial:hover {
+  background: var(--ocaso-oscuro);
+  border-color: var(--ocaso-oscuro);
+  color: var(--oro-brillo);
+}
+
+/* ==========================================================================
+   FLECHAS CONECTORAS CURVAS ANIMADAS
+   ========================================================================== */
+.conector-flecha {
+  display: flex;
+  justify-content: center;
+  padding: 14px 0;
+}
+
+.flecha-svg.desktop {
+  width: 280px;
+  height: 82px;
+  overflow: visible;
+}
+
+.flecha-svg.movil {
+  display: none;
+  width: 54px;
+  height: 62px;
+  overflow: visible;
+}
+
+.trazo-flecha {
+  stroke: var(--terracota-suave);
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-dasharray: 100;
+  stroke-dashoffset: 100;
+  transition: stroke-dashoffset 1.2s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.punta-flecha {
+  stroke: var(--terracota-suave);
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 100;
+  stroke-dashoffset: 100;
+  transition: stroke-dashoffset 0.5s ease 0.85s;
+}
+
+.conector-flecha.visible .trazo-flecha,
+.conector-flecha.visible .punta-flecha {
+  stroke-dashoffset: 0;
+}
+
+/* ==========================================================================
+   ANIMACIONES DE APARICIÓN / DESAPARICIÓN AL HACER SCROLL
+   ========================================================================== */
+.revelar-texto {
+  opacity: 0;
+  transform: translateY(26px);
+  transition: opacity 0.85s cubic-bezier(0.22, 1, 0.36, 1), transform 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.revelar-dibujo {
+  opacity: 0;
+  transform: translateY(24px) scale(0.97);
+  transition: opacity 0.95s cubic-bezier(0.22, 1, 0.36, 1), transform 0.95s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.revelar-texto.visible,
+.revelar-dibujo.visible {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+.demora-1 { transition-delay: 0.08s; }
+.demora-2 { transition-delay: 0.16s; }
+.demora-3 { transition-delay: 0.24s; }
+.demora-4 { transition-delay: 0.32s; }
+
+/* ==========================================================================
+   BLOQUE FINAL: SERVICIO AL CLIENTE, VENTA INTERNA Y FOOTER
+   ========================================================================== */
+.seccion-tienda-huesped {
+  background-color: var(--ocaso-oscuro);
+  color: var(--blanco);
+  padding: 96px 0;
+  border-top: 2px solid rgba(223, 185, 88, 0.4);
+}
+
+.cabecera-tienda {
+  text-align: center;
+  margin-bottom: 56px;
+}
+
+.etiqueta-clara {
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3.5px;
+  color: var(--oro-brillo);
+  margin-bottom: 10px;
+}
+
+.cabecera-tienda h2 {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(32px, 4.4vw, 44px);
+  font-weight: 600;
+  margin: 0 0 12px 0;
+}
+
+.cabecera-tienda p {
+  font-size: 15px;
+  color: #d6c7bc;
+  max-width: 540px;
+  margin: 0 auto 22px auto;
+  line-height: 1.65;
+}
+
+.trazo-dorado-centro {
+  width: 56px;
+  height: 1.5px;
+  margin: 0 auto;
+  background: linear-gradient(90deg, #b5653b, #dfb958);
+}
+
+.grid-tienda {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  border-top: 1px solid rgba(223, 185, 88, 0.22);
+  border-left: 1px solid rgba(223, 185, 88, 0.22);
+}
+
+.item-tienda {
+  padding: 36px 26px;
+  text-align: center;
+  border-right: 1px solid rgba(223, 185, 88, 0.22);
+  border-bottom: 1px solid rgba(223, 185, 88, 0.22);
+  transition: background 0.3s ease;
+}
+
+.item-tienda:hover {
+  background: rgba(223, 185, 88, 0.04);
+}
+
+.icono-tienda-marco {
+  width: 48px;
+  height: 48px;
+  margin: 0 auto 16px auto;
+  border-radius: 50%;
+  border: 1px solid rgba(223, 185, 88, 0.35);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: border-color 0.3s ease, background 0.3s ease;
+}
+
+.item-tienda:hover .icono-tienda-marco {
+  border-color: var(--oro-medio);
+  background: rgba(223, 185, 88, 0.08);
+}
+
+.icono-tienda-marco .material-symbols-outlined {
+  font-size: 24px;
+  color: var(--oro-brillo);
+}
+
+.item-tienda h3 {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 23px;
+  font-weight: 600;
+  margin: 0 0 8px 0;
+}
+
+.item-tienda p {
+  font-size: 13px;
+  color: #cfc1b8;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.acciones-finales {
+  margin-top: 48px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.btn-dorado-solido {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: linear-gradient(135deg, #f6e2a4, #dfb958);
+  color: #161a22;
+  text-decoration: none;
+  font-size: 13.5px;
+  font-weight: 700;
+  padding: 13px 26px;
+  border-radius: 999px;
+  transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.btn-dorado-solido:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.05);
+}
+
+.btn-borde-claro {
+  display: inline-flex;
+  align-items: center;
+  color: var(--oro-brillo);
+  border: 1px solid rgba(223, 185, 88, 0.5);
+  text-decoration: none;
+  font-size: 13.5px;
+  font-weight: 600;
+  padding: 13px 26px;
+  border-radius: 999px;
+  transition: background 0.2s ease;
+}
+
+.btn-borde-claro:hover {
+  background: rgba(223, 185, 88, 0.1);
+}
+
+/* ==========================================================================
+   FOOTER UNIFICADO
+   ========================================================================== */
+.footer-glorys {
+  background: var(--ocaso-oscuro);
+  color: #d6c7bc;
+  padding: 36px 0 44px 0;
+  border-top: 1px solid rgba(223, 185, 88, 0.28);
+}
+
+.footer-flex {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.footer-marca {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: 4px;
+  color: var(--oro-brillo);
+}
+
+.footer-glorys p {
+  margin: 4px 0 0 0;
+  font-size: 12.5px;
+  color: #a8999c;
+}
+
+.footer-tags {
+  display: flex;
+  gap: 12px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--oro-brillo);
+}
+
+.footer-copy {
+  font-size: 12px;
+  color: #a8999c;
+}
+
+/* ==========================================================================
+   BARRA MÓVIL INFERIOR Y RESPONSIVO
+   ========================================================================== */
+.nav-movil-inferior {
+  display: none;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 64px;
+  background: rgba(22, 26, 34, 0.96);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-top: 1px solid rgba(223, 185, 88, 0.32);
+  box-shadow: 0 -8px 26px rgba(0, 0, 0, 0.4);
+  z-index: 1050;
+  align-items: center;
+  justify-content: space-around;
+  padding: 4px 6px;
+}
+
+.item-nav-movil {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  text-decoration: none;
+  color: #a8b2c1;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  padding: 6px 2px;
+  border-radius: 12px;
+  transition: color 0.2s ease, transform 0.15s ease, background 0.2s ease;
+}
+
+.item-nav-movil .material-symbols-outlined {
+  font-size: 21px;
+}
+
+.item-nav-movil.activo {
+  color: var(--oro-brillo);
+  background: rgba(223, 185, 88, 0.1);
+}
+
+.item-nav-movil.activo .material-symbols-outlined {
+  color: var(--oro-medio);
+}
+
+@media (max-width: 860px) {
+  .contenedor-ancho {
+    padding: 0 22px;
+  }
+
+  .paso-bloque {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .paso-bloque.invertido .paso-ilustracion {
+    order: 1;
+  }
+
+  .paso-bloque.invertido .paso-texto {
+    order: 2;
+  }
+
+  .flecha-svg.desktop {
+    display: none;
+  }
+
+  .flecha-svg.movil {
+    display: block;
+  }
+
+  .grid-tienda {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 720px) {
+  .navbar-glorys {
+    padding: 12px 16px;
+  }
+
+  .enlace-telefono,
+  .enlace-volver span:last-child {
+    display: none;
+  }
+
+  .nombre-marca {
+    font-size: 21px;
+    letter-spacing: 3px;
+  }
+
+  .nav-movil-inferior {
+    display: flex;
+  }
+
+  .grid-tienda {
+    grid-template-columns: 1fr;
+  }
+
+  .btn-editorial,
+  .btn-dorado-solido,
+  .btn-borde-claro {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .footer-flex {
+    flex-direction: column;
+    text-align: center;
+    gap: 12px;
+  }
+
+  .footer-glorys {
+    padding: 32px 0 96px 0;
+  }
+}
+
+/* ==========================================================================
+   BLOQUE ADICIONAL: ¿YA RESERVASTE EN LÍNEA?
+   ========================================================================== */
+.aviso-reserva-online {
+  margin-top: 76px;
+  background: var(--crema-atardecer);
+  border: 1px solid var(--borde-arena);
+  border-left: 3.5px solid var(--terracota-suave);
+  border-radius: 16px;
+  padding: 28px 34px;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  box-shadow: 0 18px 40px rgba(36, 30, 32, 0.06);
+}
+
+.aviso-online-icono {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: var(--arena-calida);
+  border: 1px solid var(--borde-arena);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.aviso-online-icono .material-symbols-outlined {
+  font-size: 26px;
+  color: var(--terracota-suave);
+}
+
+.aviso-online-contenido {
+  flex: 1;
+}
+
+.etiqueta-online {
+  display: block;
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  color: var(--terracota-suave);
+  margin-bottom: 6px;
+}
+
+.aviso-online-contenido h3 {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 27px;
+  font-weight: 600;
+  color: var(--texto-profundo);
+  margin: 0 0 6px 0;
+  line-height: 1.15;
+}
+
+.aviso-online-contenido p {
+  font-size: 14.5px;
+  color: var(--texto-suave);
+  line-height: 1.65;
+  margin: 0;
+}
+
+.aviso-reserva-online .btn-editorial {
+  flex-shrink: 0;
+}
+
+@media (max-width: 860px) {
+  .aviso-reserva-online {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 24px 22px;
+    gap: 16px;
+  }
+
+  .aviso-reserva-online .btn-editorial {
+    width: 100%;
+    justify-content: center;
+  }
+}
